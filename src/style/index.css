@@ -1,0 +1,7 @@
+/* Easy Input Chrome Extension - Main Styles */
+/* Import all module styles */
+
+@import './floating-input.css';
+@import './animations.css';
+@import './dark-mode.css';
+

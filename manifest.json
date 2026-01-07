@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Easy Input",
+  "version": "1.0.0",
+  "description": "在可编辑元素下方显示浮动输入框，支持二次确认和内容优化",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["dist/config.js", "dist/content.js"],
+      "css": ["dist/style/index.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "dist/icons/icon16.png",
+    "48": "dist/icons/icon48.png",
+    "128": "dist/icons/icon128.png"
+  },
+  "options_page": "dist/page/options/options.html",
+  "action": {
+    "default_popup": "dist/page/popup/popup.html",
+    "default_title": "Easy Input 设置"
+  }
+}
+
